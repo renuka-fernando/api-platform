@@ -115,8 +115,9 @@ const sessionMiddleware = session({
 //
 // The checks run in the background every cache_ttl, and a probe is answered from the
 // latest result, so a probe never waits on the database (a SELECT 1 can take up to
-// check_timeout). Design mode, with no checks to run, stays on demand. server.js stops
-// the refresher on shutdown, before it closes the database.
+// check_timeout). Design mode, with no checks to run, stays on demand. server.js starts
+// the refresher once the portal is loaded, and stops it on shutdown, before it closes the
+// database.
 const healthChecker = new HealthChecker({ cacheTtlMs: config.health.cacheTtlMs });
 if (!config.designMode?.enabled) {
     const db = require('./db/driver');
@@ -127,7 +128,6 @@ if (!config.designMode?.enabled) {
         poolStats: db.poolStats,
         settings: dbHealth,
     }), { timeoutMs: dbHealth.checkTimeoutMs });
-    healthChecker.start(config.health.cacheTtlMs);
 }
 registerHealthRoutes(app, {
     checker: healthChecker,
