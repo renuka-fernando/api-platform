@@ -219,6 +219,9 @@ async function startServer() {
         await app.healthChecker.start(config.health.cacheTtlMs);
     }
 
+    // A signal can arrive while the steps above are waiting.
+    if (gracefulShutdown.isShuttingDown()) return;
+
     if (!useHttps) {
         server = http.createServer(app).listen(PORT, '0.0.0.0', onListening);
     } else {
