@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 370" width="960" height="370" role="img" aria-label="Today the builder downloads example v1.7.1 from the public repo. With this PR it also looks at the copy packed with the builder, v1.7.2, and uses the higher version.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-size:15px;fill:#0b1f4b}
+.h{font-size:19px;font-weight:700}.b{font-weight:700}.s{fill:#4a5878;font-size:14px}.ok{fill:#1f5fd0;font-size:14px}
+rect.n{fill:#fff;stroke:#c3cde3;stroke-width:1.5}rect.p{fill:#e6edfb;stroke:#c3cde3;stroke-width:1.5}rect.g{fill:#e6edfb;stroke:#1f5fd0;stroke-width:2.5}
+.e{fill:none;stroke:#c3cde3;stroke-width:2.5}.eg{fill:none;stroke:#1f5fd0;stroke-width:3}
+.a1{offset-path:path("M250 96H390");animation:a1 3.2s linear infinite}@keyframes a1{0%{offset-distance:0%;opacity:1}0%{offset-distance:0%;opacity:1}45%{offset-distance:100%;opacity:1}48%,100%{offset-distance:100%;opacity:0}}
+.a2{offset-path:path("M580 96H712");animation:a2 3.2s linear infinite}@keyframes a2{0%{offset-distance:0%;opacity:0}50%{offset-distance:0%;opacity:1}95%{offset-distance:100%;opacity:1}98%,100%{offset-distance:100%;opacity:0}}
+.c1{offset-path:path("M250 240C325 240 325 268 390 268");animation:c1 3.2s linear infinite}@keyframes c1{0%{offset-distance:0%;opacity:1}0%{offset-distance:0%;opacity:1}45%{offset-distance:100%;opacity:1}48%,100%{offset-distance:100%;opacity:0}}
+.c3{offset-path:path("M250 316C325 316 325 288 390 288");animation:c3 3.2s linear infinite}@keyframes c3{0%{offset-distance:0%;opacity:1}0%{offset-distance:0%;opacity:1}42%{offset-distance:92%;opacity:1}45%,100%{offset-distance:92%;opacity:0}}
+.c2{offset-path:path("M580 278H712");animation:c2 3.2s linear infinite}@keyframes c2{0%{offset-distance:0%;opacity:0}50%{offset-distance:0%;opacity:1}95%{offset-distance:100%;opacity:1}98%,100%{offset-distance:100%;opacity:0}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="958" height="368" rx="12" fill="#ffffff" stroke="#c3cde3"/>
+<text class="h" x="28" y="38">Today: every Go module policy is downloaded</text>
+<path class="eg" d="M250 96H390"/><path class="eg" d="M580 96H712"/><path d="M381 90L390 96L381 102z" fill="#1f5fd0"/><path d="M712 90L721 96L712 102z" fill="#1f5fd0"/>
+<rect class="n" x="28" y="66" width="222" height="60" rx="8"/><text class="b" x="44" y="91">Public repo</text><text class="s" x="44" y="112">example v1.7.1</text>
+<rect class="n" x="390" y="66" width="190" height="60" rx="8"/><text class="b" x="406" y="91">Gateway builder</text><text class="s" x="406" y="112">build.yaml asks @v1</text>
+<rect class="g" x="722" y="66" width="210" height="60" rx="8"/><text class="b" x="738" y="91">Gateway gets</text><text class="ok" x="738" y="112">v1.7.1 from public</text>
+<circle class="a1" r="8" fill="#1f5fd0"/><circle class="a2" r="8" fill="#1f5fd0"/>
+<path d="M28 152H932" stroke="#c3cde3"/>
+<text class="h" x="28" y="190">With this PR: the highest matching version wins</text>
+<path class="eg" d="M250 240C325 240 325 268 390 268"/><path class="e" d="M250 316C325 316 325 288 390 288"/><path class="eg" d="M580 278H712"/><path d="M381 262L390 268L381 274z" fill="#1f5fd0"/><path d="M381 282L390 288L381 294z" fill="#c3cde3"/><path d="M712 272L721 278L712 284z" fill="#1f5fd0"/>
+<rect class="p" x="28" y="210" width="222" height="60" rx="8"/><text class="b" x="44" y="235">Packed with the builder</text><text class="s" x="44" y="256">example v1.7.2</text>
+<rect class="n" x="28" y="286" width="222" height="60" rx="8"/><text class="b" x="44" y="311">Public repo</text><text class="s" x="44" y="332">example v1.7.1</text>
+<rect class="n" x="390" y="248" width="190" height="60" rx="8"/><text class="b" x="406" y="273">Gateway builder</text><text class="s" x="406" y="294">build.yaml asks @v1</text>
+<rect class="g" x="722" y="248" width="210" height="60" rx="8"/><text class="b" x="738" y="273">Gateway gets</text><text class="ok" x="738" y="294">v1.7.2, packed</text>
+<text class="s" x="485" y="330" text-anchor="middle">compares both versions</text>
+<circle class="c1" r="8" fill="#1f5fd0"/><circle class="c3" r="8" fill="#8a99bd"/><circle class="c2" r="8" fill="#1f5fd0"/>
+</svg>

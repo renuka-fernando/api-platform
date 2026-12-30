@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-label="With v1.7.2 packed and a request for v1: public v1.7.1 and v1.7.2 give the packed copy, public v1.7.3 and v1.8.0 give the public version.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-size:15px;fill:#0b1f4b}
+.h{font-size:19px;font-weight:700}.b{font-weight:700}.s{fill:#4a5878;font-size:14px}.ok{fill:#1f5fd0;font-size:14px}
+rect.n{fill:#fff;stroke:#c3cde3;stroke-width:1.5}rect.p{fill:#e6edfb;stroke:#c3cde3;stroke-width:1.5}rect.g{fill:#e6edfb;stroke:#1f5fd0;stroke-width:2.5}
+.e{fill:none;stroke:#c3cde3;stroke-width:2.5}.eg{fill:none;stroke:#1f5fd0;stroke-width:3}
+.hl{animation:hl 8s ease-in-out infinite}@keyframes hl{0%,20%{transform:translateX(0px)}25%,45%{transform:translateX(184px)}50%,70%{transform:translateX(368px)}75%,95%{transform:translateX(552px)}100%{transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="958" height="298" rx="12" fill="#ffffff" stroke="#c3cde3"/>
+<text class="h" x="28" y="38">build.yaml asks for example@v1, v1.7.2 is packed with the builder</text>
+<text class="b" x="28" y="98">Newest public</text><text class="b" x="28" y="174">Packed</text><text class="b" x="28" y="250">Build uses</text><rect class="n" x="212" y="60" width="172" height="60" rx="8"/><text class="b" x="228" y="96">v1.7.1</text><rect class="p" x="212" y="136" width="172" height="60" rx="8"/><text class="b" x="228" y="172">v1.7.2</text><rect class="g" x="212" y="212" width="172" height="60" rx="8"/><text class="b" x="228" y="237">v1.7.2, packed</text><text class="s" x="228" y="258">packed is higher</text>
+<rect class="n" x="396" y="60" width="172" height="60" rx="8"/><text class="b" x="412" y="96">v1.7.2</text><rect class="p" x="396" y="136" width="172" height="60" rx="8"/><text class="b" x="412" y="172">v1.7.2</text><rect class="g" x="396" y="212" width="172" height="60" rx="8"/><text class="b" x="412" y="237">v1.7.2, packed</text><text class="s" x="412" y="258">packed wins a tie</text>
+<rect class="n" x="580" y="60" width="172" height="60" rx="8"/><text class="b" x="596" y="96">v1.7.3</text><rect class="p" x="580" y="136" width="172" height="60" rx="8"/><text class="b" x="596" y="172">v1.7.2</text><rect class="g" x="580" y="212" width="172" height="60" rx="8"/><text class="b" x="596" y="237">v1.7.3, public</text><text class="s" x="596" y="258">public is higher</text>
+<rect class="n" x="764" y="60" width="172" height="60" rx="8"/><text class="b" x="780" y="96">v1.8.0</text><rect class="p" x="764" y="136" width="172" height="60" rx="8"/><text class="b" x="780" y="172">v1.7.2</text><rect class="g" x="764" y="212" width="172" height="60" rx="8"/><text class="b" x="780" y="237">v1.8.0, public</text><text class="s" x="780" y="258">public is higher</text>
+<rect class="hl" x="205" y="52" width="186" height="228" rx="12" fill="none" stroke="#0b1f4b" stroke-width="3"/>
+</svg>
