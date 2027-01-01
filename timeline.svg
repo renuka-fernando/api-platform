@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-label="Timeline of one 233 ms request. The request policy took most of its time on the body, then the backend, then the response policy on the body. The header steps took under 2 ms each.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-size:15px;fill:#0b1f4b}
+.h{font-size:19px;font-weight:700}.b{font-weight:700}.s{fill:#4a5878;font-size:14px}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;font-weight:600}
+.mid{text-anchor:middle}.end{text-anchor:end}.am{fill:#8a4b00}.bl{fill:#1f5fd0}
+.bg{fill:#f3f5fa}.p{fill:#1f5fd0}.k{fill:#8a99bd}
+.r0{transform-box:fill-box;transform-origin:left;animation:r0 8s linear infinite}@keyframes r0{0%,0.00%{transform:scaleX(0)}0.40%,98%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+.r1{transform-box:fill-box;transform-origin:left;animation:r1 8s linear infinite}@keyframes r1{0%,0.32%{transform:scaleX(0)}29.49%,98%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+.r2{transform-box:fill-box;transform-origin:left;animation:r2 8s linear infinite}@keyframes r2{0%,29.55%{transform:scaleX(0)}49.38%,98%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+.r3{transform-box:fill-box;transform-origin:left;animation:r3 8s linear infinite}@keyframes r3{0%,49.43%{transform:scaleX(0)}49.83%,98%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+.r4{transform-box:fill-box;transform-origin:left;animation:r4 8s linear infinite}@keyframes r4{0%,49.62%{transform:scaleX(0)}66.00%,98%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+.h1{animation:h1 8s linear infinite}@keyframes h1{0%{transform:translateX(0);opacity:1}66%{transform:translateX(500px);opacity:1}67%,100%{transform:translateX(500px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="958" height="398" rx="12" fill="#ffffff" stroke="#c3cde3"/>
+<text class="h" x="28" y="38">One request, 233 ms: where did the time go?</text>
+<text class="s" x="28" y="62">A 100 ms request policy and a 50 ms response policy that read the body, and a 70 ms backend</text>
+<text class="s" x="770" y="96">In the log</text>
+<text class="b" x="28" y="123">Request headers</text><text class="m bl" x="28" y="140">polReqHUs</text><rect class="bg" x="250" y="110" width="500" height="30" rx="5"/><rect class="p r0" x="250.0" y="110" width="4.0" height="30" rx="3"/><text class="m" x="770" y="130">"907"</text><text class="s end" x="932" y="130">0.9 ms</text>
+<text class="b" x="28" y="169">Request body</text><text class="m bl" x="28" y="186">polReqBUs</text><rect class="bg" x="250" y="156" width="500" height="30" rx="5"/><rect class="p r1" x="252.4" y="156" width="221.0" height="30" rx="5"/><text class="m" x="770" y="176">"102988"</text><text class="s end" x="932" y="176">103 ms</text>
+<text class="b" x="28" y="215">Backend</text><text class="m s" x="28" y="232">upSvcT</text><rect class="bg" x="250" y="202" width="500" height="30" rx="5"/><rect class="k r2" x="473.8" y="202" width="150.2" height="30" rx="5"/><text class="m" x="770" y="222">"70"</text><text class="s end" x="932" y="222">70 ms</text>
+<text class="b" x="28" y="261">Response headers</text><text class="m bl" x="28" y="278">polRespHUs</text><rect class="bg" x="250" y="248" width="500" height="30" rx="5"/><rect class="p r3" x="624.5" y="248" width="4.0" height="30" rx="3"/><text class="m" x="770" y="268">"449"</text><text class="s end" x="932" y="268">0.4 ms</text>
+<text class="b" x="28" y="307">Response body</text><text class="m bl" x="28" y="324">polRespBUs</text><rect class="bg" x="250" y="294" width="500" height="30" rx="5"/><rect class="p r4" x="625.9" y="294" width="124.1" height="30" rx="5"/><text class="m" x="770" y="314">"57826"</text><text class="s end" x="932" y="314">58 ms</text>
+<path class="h1" d="M250 104V332" stroke="#0b1f4b" stroke-width="2" stroke-dasharray="4 4"/>
+<rect class="ok2" x="28" y="346" width="904" height="36" rx="8" fill="#e6edfb"/><text x="44" y="369">Headers and body need their own fields. With only the headers, both policies would look like 0.9 ms and 0.4 ms.</text>
+</svg>
